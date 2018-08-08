@@ -6,6 +6,7 @@ Health: 100, or 50 hearts. Due to being 30% corporeal, they act like they have 3
 Movement Speed: 0.333334, or slightly slower than a sprinting player.
 
 Attack Damage: 6, or 3 hearts.
+
 Follow Range: 70 blocks. They're visible up to 80 blocks away.
 
 Armor: Shades have an armor value of 0 by default, and can't pick up loot by default. However, they can wear armor and it'll appear on them if they do. They can also wield weapons or shields, since they can hold items; these will also appear if a Shade is holding them.
