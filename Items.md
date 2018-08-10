@@ -41,10 +41,10 @@ Effects: If the attacked entity is partially incorporeal, it takes full damage a
 ### Bow of Corporeality
 Attack Damage: Doesn't modify melee attack damage.  
 Attack Speed: Doesn't modify melee attack speed.  
-Arrow Damage: Same as normal arrows. Accepts all vanilla arrows and [Dusted Arrows of Corporeality](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#dusted-arrow-of-corporeality).
+Arrow Damage: Same as normal arrows. Accepts all vanilla arrows and [Dusted Arrows of Corporeality](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#dusted-arrow-of-corporeality).  
 Effects: If the attacked entity is partially incorporeal, it takes full damage and knockback; a sound is also played. Applies to arrows shot from the bow.
 ### Venombow of Corporeality
 Attack Damage: Doesn't modify melee attack damage.  
 Attack Speed: Doesn't modify melee attack speed.  
-Arrow Damage: Same as normal arrows. Accepts all vanilla arrows besides [tipped arrows](https://minecraft.gamepedia.com/Arrow#Tipped_arrows), and accepts [Dusted Arrows of Corporeality](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#dusted-arrow-of-corporeality).
+Arrow Damage: Same as normal arrows. Accepts all vanilla arrows besides [tipped arrows](https://minecraft.gamepedia.com/Arrow#Tipped_arrows), and accepts [Dusted Arrows of Corporeality](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#dusted-arrow-of-corporeality).  
 Effects: If the attacked entity is partially incorporeal, it takes full damage and knockback; a sound is also played. Applies to arrows shot from the bow. Like [Venombows](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#venombow), all arrows shot from the bow are poisoned and inflict Poison II for 5 seconds.
