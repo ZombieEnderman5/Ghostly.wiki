@@ -15,8 +15,8 @@ Smelted from [Corporealite Ore](https://github.com/ZombieEnderman5/Ghostly/wiki/
 ## Corporealite Nugget
 Pretty much useless currently, unless you have a mod installed that makes use of it or add a new recipe using it via [data packs](https://minecraft.gamepedia.com/Data_pack).
 ## Corporeality Toolset
-Durability of tools & weapons: 300
-Durability of bows: 434
+Durability of tools & weapons: 300  
+Durability of bows: 434  
 All items in this toolset always have an enchantment gleam and can't be enchanted.
 ### Sword of Corporeality
 Attack Damage: 6, or 3 hearts.  
