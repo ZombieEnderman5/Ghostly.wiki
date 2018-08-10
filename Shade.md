@@ -13,4 +13,4 @@ Shade spawn in [the Overworld](https://minecraft.gamepedia.com/The_Overworld), [
 ### Audio
 Shades have some alternate sounds, enabled by default. You can turn them off in the config.
 ### Loot
-Shades can drop 0-2 [Shadow Dust](https://github.com/ZombieEnderman5/Ghostly/wiki/Items).
+Shades can drop 0-2 [Shadow Dust](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#shadow-dust).
