@@ -6,7 +6,8 @@
 * [Possessed TBD Undead](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-TBD-Undead)
 * [Darkness Mage](https://github.com/ZombieEnderman5/Ghostly/wiki/Darkness-Mage)
 * [Sickened Spider](https://github.com/ZombieEnderman5/Ghostly/wiki/Sickened-Spider)
-* [Shadow Remnant](https://github.com/ZombieEnderman5/Ghostly/wiki/Shadow_Remnant)  
+* [Shadow Remnant](https://github.com/ZombieEnderman5/Ghostly/wiki/Shadow_Remnant)
+
 [Items](https://github.com/ZombieEnderman5/Ghostly/wiki/Items)
 * [Shadow Dust](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#shadow-dust)
 * [Dusted Arrow of Corporeality](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#dusted-arrow-of-corporeality)
@@ -16,7 +17,8 @@
 * [Venombow](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#venombow)
 * [Corporealite Ingot](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#corporealite-ingot)
 * [Corporealite Nugget](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#corporealite-nugget)
-* [Corporeality Toolset](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#corporeality-toolset)  
+* [Corporeality Toolset](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#corporeality-toolset)
+
 [Blocks](https://github.com/ZombieEnderman5/Ghostly/wiki/Blocks)
 * [Corporealite Ore](https://github.com/ZombieEnderman5/Ghostly/wiki/Blocks#corporealite-ore)
 * [Block of Corporealite](https://github.com/ZombieEnderman5/Ghostly/wiki/Blocks#block-of-corporealite)
