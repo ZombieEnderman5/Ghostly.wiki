@@ -1,7 +1,7 @@
 ### Appearance
 Shades appear as black, mostly transparent bipeds.
 ### Statistics
-Health: 100, or 50 hearts. Due to being 30% corporeal, they act like they have 300 health, or 150 hearts, instead unless you're attacking them with a [Corporeality tool](https://github.com/ZombieEnderman5/Ghostly/wiki/Corporeality-Toolset).  
+Health: 100, or 50 hearts. Due to being 30% corporeal, they act like they have 300 health, or 150 hearts, instead unless you're attacking them with a [Corporeality tool](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#corporeality-toolset).  
 Movement Speed: 0.333334, or slightly slower than a sprinting player.  
 Attack Damage: 6, or 3 hearts.  
 Follow Range: 70 blocks. Visible up to 80 blocks away.  
