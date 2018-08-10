@@ -6,7 +6,7 @@
 * [Possessed TBD Undead](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-TBD-Undead)
 * [Darkness Mage](https://github.com/ZombieEnderman5/Ghostly/wiki/Darkness-Mage)
 * [Sickened Spider](https://github.com/ZombieEnderman5/Ghostly/wiki/Sickened-Spider)
-* [Shadow Remnant](https://github.com/ZombieEnderman5/Ghostly/wiki/Shadow_Remnant)
+* [Shadow Remnant](https://github.com/ZombieEnderman5/Ghostly/wiki/Shadow-Remnant)
 
 [Items](https://github.com/ZombieEnderman5/Ghostly/wiki/Items)
 * [Shadow Dust](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#shadow-dust)
