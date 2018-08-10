@@ -4,3 +4,5 @@
 * [Possessed Undead](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-Undead)
 * [Possessed HDE Undead](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-HDE-Undead)
 * [Possessed TBD Undead](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-TBD-Undead)
+* [Darkness Mage](https://github.com/ZombieEnderman5/Ghostly/wiki/Darkness_Mage)
+* [Sickened Spider](https://github.com/ZombieEnderman5/Ghostly/wiki/Sickened_Spider)
