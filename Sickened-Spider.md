@@ -11,4 +11,4 @@ Default [spider](https://minecraft.gamepedia.com/Spider) behavior. Like [cave sp
 ### Spawning
 Sickened Spiders spawn anywhere normal [spiders](https://minecraft.gamepedia.com/Spider) spawn, and should be compatible with [biome](https://minecraft.gamepedia.com/Biome)-adding mods.
 ### Loot
-0-2 [Venomstring](https://github.com/ZombieEnderman5/Ghostly/wiki/Items), -1 to 1 [Sickened Spider Eye(s)](https://github.com/ZombieEnderman5/Ghostly/wiki/Items) if killed by a player, and 0-1 [Shadow Dust](https://github.com/ZombieEnderman5/Ghostly/wiki/Items).
+0-2 [Venomstring](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#venomstring), -1 to 1 [Sickened Spider Eye(s)](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#sickened-spider-eye) if killed by a player, and 0-1 [Shadow Dust](https://github.com/ZombieEnderman5/Ghostly/wiki/Items#shadow-dust).
