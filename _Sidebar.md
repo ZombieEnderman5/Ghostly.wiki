@@ -1,5 +1,5 @@
 [Home](https://github.com/ZombieEnderman5/Ghostly/wiki)  
-[Mobs](https://github.com/ZombieEnderman5/Ghostly/wiki/Mobs)  
+[Mobs](https://github.com/ZombieEnderman5/Ghostly/wiki/Mobs)
 * [Shade](https://github.com/ZombieEnderman5/Ghostly/wiki/Shade)
 * [Possessed Undead](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-Undead)
 * [Possessed HDE Undead](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-HDE-Undead)
