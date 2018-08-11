@@ -22,3 +22,8 @@
 [Blocks](https://github.com/ZombieEnderman5/Ghostly/wiki/Blocks)
 * [Corporealite Ore](https://github.com/ZombieEnderman5/Ghostly/wiki/Blocks#corporealite-ore)
 * [Block of Corporealite](https://github.com/ZombieEnderman5/Ghostly/wiki/Blocks#block-of-corporealite)
+
+[Projectiles](https://github.com/ZombieEnderman5/Ghostly/wiki/Projectiles)
+* [Tiny Shadow Orb](https://github.com/ZombieEnderman5/Ghostly/wiki/Projectiles#tiny-shadow-orb)
+* [Shadow Orb](https://github.com/ZombieEnderman5/Ghostly/wiki/Projectiles#shadow-orb)
+* [Giant Shadow Orb](https://github.com/ZombieEnderman5/Ghostly/wiki/Projectiles#giant-shadow-orb)
