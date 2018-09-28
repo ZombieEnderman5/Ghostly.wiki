@@ -9,7 +9,7 @@ Current mobs are as follows:
 * [Darkness Mage](https://github.com/ZombieEnderman5/Ghostly/wiki/Darkness-Mage)
 * [Sickened Spider](https://github.com/ZombieEnderman5/Ghostly/wiki/Sickened-Spider)
 
-Mobs exclusive Hardcore Dimension Expansion:
+Mobs exclusive to Hardcore Dimension Expansion:
 * [Possessed Hunchbone](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-HDE-Undead)
 * [Possessed Wither Hunchbone](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-HDE-Undead)
 * [Possessed Withered Zombie](https://github.com/ZombieEnderman5/Ghostly/wiki/Possessed-HDE-Undead)
