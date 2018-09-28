@@ -28,7 +28,7 @@ Default [wither skeleton](https://minecraft.gamepedia.com/Wither_Skeleton) behav
 Possessed Wither Hunchbones spawn anywhere in [the Nether](https://minecraft.gamepedia.com/The_Nether) if the fortress restriction option for them is off, and should be compatible with [biome](https://minecraft.gamepedia.com/Biome)-adding mods.
 ### Loot
 Same as normal [wither skeletons](https://minecraft.gamepedia.com/Wither_Skeleton).
-## Withered Zombie
+## Possessed Withered Zombie
 ### Appearance
 The average Withered Zombie, but with glowing eyes. Withered Zombies look like [zombies](https://minecraft.gamepedia.com/Zombie), but with blackened flesh and are slightly smaller - 75% the width, 90% the height. Eyes come in 14 total color combinations, which are detailed on the project's CurseForge page.
 ### Statistics
@@ -36,7 +36,7 @@ Health: 67, or 33.5 hearts. Fully corporeal, so no health buffs or debuffs based
 Movement Speed: 0.35, approximately as fast as a sprinting player, on the slower side.  
 Attack Damage: 5, or 2.5 hearts.  
 Follow Range: 40 blocks. Visible up to 64 blocks away.  
-Armor: Possessed Zombies have an armor value of 2 by default, same as normal Withered Zombies.
+Armor: Possessed Withered Zombies have an armor value of 2 by default, same as normal Withered Zombies.
 ### Behavior
 Default [zombie](https://minecraft.gamepedia.com/Zombie) behavior, besides not attacking villagers. Unlike normal [zombies](https://minecraft.gamepedia.com/Zombie), Possessed Withered Zombies will always pick up loot and break doors. If toggled off in the config, they will immediately disappear from any worlds they were present in without dropping anything. If this was done in-game when the game was paused, they won't disappear until the game is resumed.
 ### Spawning
